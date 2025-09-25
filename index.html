@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="description" content="Finito Films MX es una productora de cine autoral fundada en 2024, dedicada a crear historias poderosas, éticas y con proyección internacional.">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="keywords" content="finito, finito films, finitofilms, finito mx, finito films mx, aida herrerias, miguel garcia moreno, quintin moreno, alejandra rodriguez, productora de cine, cine mexicano">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title>Finito Films MX</title>
+
+        <script type="application/ld+json">
+          {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "name": "Finito Films MX",
+            "url": "https://www.finito-films.mx",
+            "logo": "https://www.finito-films.mx/img/finito.png",
+            "sameAs": [
+              "https://www.facebook.com/finitofilmsmx",
+              "https://twitter.com/finitofilmsmx",
+              "https://www.instagram.com/finitofilmsmx"
+            ],
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "telephone": "+52-55-3040-8478",
+              "contactType": "Servicio al cliente",
+              "email": "finitofilms@gmail.com",
+              "areaServed": "MX",
+              "availableLanguage": ["Spanish"]
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Calle Falsa 123",
+              "addressLocality": "Ciudad de México",
+              "postalCode": "01000",
+              "addressCountry": "MX"
+            },
+            "employee": [
+              {
+                "@type": "Person",
+                "name": "Miguel García Moreno",
+                "jobTitle": "Director y guionista",
+                "image": "https://www.finito-films.mx/img/person1.jpg",
+                "url": "https://www.imdb.com/es/name/nm5435318/"
+              },
+              {
+                "@type": "Person",
+                "name": "Aída Herrerías",
+                "jobTitle": "Productora",
+                "image": "https://www.finito-films.mx/img/person2.jpg",
+                "url": "https://www.imdb.com/es-es/name/nm10120325/"
+              },
+              {
+                "@type": "Person",
+                "name": "Quintín Moreno",
+                "jobTitle": "Productor Ejecutivo",
+                "image": "https://www.finito-films.mx/img/person3.jpg"
+              },
+              {
+                "@type": "Person",
+                "name": "Alejandra Rodríguez",
+                "jobTitle": "Guionista",
+                "image": "https://www.finito-films.mx/img/person4.jpg",
+                "url": "https://www.imdb.com/es/name/nm8141326/"
+              }
+            ]
+          }
+          </script>
+        <link rel="stylesheet" href="style.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@900&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Bebas+Neue&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link href='https://cdn.boxicons.com/fonts/basic/boxicons.min.css' rel='stylesheet'>
+        <link rel="icon" href="img/logo.svg" type="image/svg+xml" />
+        
+    </head>
+    
+    <body>
+      <script src="https://unpkg.com/gsap@3/dist/gsap.min.js"></script>
+  <script src="https://unpkg.com/gsap@3/dist/ScrollTrigger.min.js"></script>
+
+      <script src="app.js" defer></script>
+    <div id="menu-toggle" class="menu-icon">
+            <!-- Use your SVG icon -->
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="30px" height="30px" fill="red">
+            <path d="M3 6h18v2H3V6zm0 5h18v2H3v-2zm0 5h18v2H3v-2z"/>
+        </svg>
+    </div>
+
+        <nav id="side-nav" class="side-nav hidden-nav">
+            <ul>
+              <li><a href="#head">INICIO</a></li>
+              <li><a href="#about">QUIÉNES SOMOS</a></li>
+              <li><a href="#info">EQUIPO</a></li>
+              <li><a href="#projects">PROYECTOS</a></li>
+              <li><a href="#contact">CONTACTO</a></li>
+            </ul>
+          </nav>
+
+        <div id="landing" class="landing-page">
+            <div class="logo-container">
+                <img class="logoS" src="img/finito.png" alt="logo wayz">
+            </div>
+        </div>
+
+<div id="main-site" class="hidden">
+        <div class ="container">
+            <header>
+                <div class="head-left">
+                    <img src="img/finito.png" alt="logo">
+                </div>
+
+                <div class="head-right">
+                    <p><a href="#head">INICIO</a></p>
+                    <p><a href="#about">QUIÉNES SOMOS</a></p>
+                    <p><a href="#info">EQUIPO</a></p>
+                    <p><a href="#projects">PROYECTOS</a></p>
+                    <p><a href="#contact">CONTACTO</a></p>
+                </div>
+            </header>
+
+            <section class="hero-section autoBlur">
+                <div class="hero-vid">
+                    <video loop autoplay muted plays-inline class="hero-video">
+                        <source src="videos/video1.mp4" type="video/mp4">
+                    </video>
+
+                    <div class="video-fade-bottom"></div>
+
+                    <div class="hero-info">
+                        <h1>FINITO FILMS</h1>
+                        <p> Cine que transforma, historias que resuenan.</p>
+                    </div>
+                        <div class="scroll-down-arrow">
+                            <svg xmlns="http://www.w3.org/2000/svg" height="80px" viewBox="0 -960 960 960" width="40px" fill="red">
+                                <path d="M480-200 240-440l56-56 184 183 184-183 56 56-240 240Zm0-240L240-680l56-56 184 183 184-183 56 56-240 240Z"/>
+                              </svg>
+                        </div>
+
+                </div>
+            </section>
+
+            <section id="about" class="about-section">
+              <div class="autoBlur">
+                <div class="image-box autoTakeFull">
+                  <img src="img/quienessomos.jpg" alt="about-image">
+                </div> 
+                    <h1>Historia de la productora</h1>
+                    <h4>Sobre Finito Films...</h4>
+                    <h5>Finito Films es una productora fundada en 2024 dedicada al desarrollo de proyectos autorales que desafían convenciones narrativas y visuales. Apostamos por propuestas con identidad propia y vocación internacional, trabajando de forma colaborativa y ética, desde la escritura hasta la distribución, para impulsar procesos sostenibles y narrativas poderosas.
+                    </h5>
+                </div>
+            </section>
+
+        <section id="info" class="info-section">
+            <h1>NUESTRO EQUIPO</h1>
+            <div class="info-block">
+              
+              <!-- Person 1 -->
+              <div class="person">
+                <div class="image-content">
+                  <img src="img/person1.jpg" alt="Miguel">
+                </div>
+                <div class="text-content">
+                  <h3>
+                    Miguel García Moreno 
+                    <a href="https://www.imdb.com/es/name/nm5435318/" target="_blank" rel="noopener noreferrer">
+                      <button class="imdb-button">IMDB</button>
+                    </a>
+                  </h3>
+                  <h4>Director y guionista</h4>
+                  <p>
+                    Guionista y creador audiovisual. Es co-creador de la exitosa serie “Control Z” (Netflix, 2020-2022), un thriller juvenil 
+                    que alcanzó millones de espectadores a nivel global, entre otras series. También ha escrito largometrajes exitosos como “El Roomie” (2024),“Infelices para Siempre” (2023) 
+                    y películas de género como "Animales Humanos” (2020). Su enfoque creativo se centra en historias psicológicas, contemporáneas y provocadoras que indagan en la intimidad y
+                    el comportamiento humano. En 2024, escribe y dirige su ópera prima “El Hogar”, 
+                    actualmente en etapa de postproducción.
+                  </p>
+                </div>
+              </div>
+          
+              <!-- Person 2 -->
+              <div class="person">
+                <div class="image-content">
+                  <img src="img/person2.jpg" alt="Aida">
+                </div>
+                <div class="text-content">
+                  <h3>
+                    Aída Herrerías
+                    <a href="https://www.imdb.com/es-es/name/nm10120325/" target="_blank" rel="noopener noreferrer">
+                      <button class="imdb-button">IMDB</button>
+                    </a>
+                  </h3>
+                  <h4>Productora</h4>
+                  <p>
+                    Productora enfocada en cine independiente con proyección internacional. Ha producido largometrajes como Mi novia es la revolución (Roma, FIC Monterrey) y No quiero ser polvo (Festival de El Cairo), además de cortometrajes como El color de la habitación (FIC Morelia, Ariel). Su experiencia incluye colaboraciones en producciones de gran escala colaborando con cineastas como  Carlos Carrera en Confesiones, y su paso por el Taller de Desarrollo de Proyectos de Ibermedia en 2023 reafirmó su interés en la coproducción iberoamericana. Desde 2024 lidera Finito Films, impulsando proyectos que conectan nuevas voces del cine con audiencias globales.            </p>
+                </div>
+              </div>
+          
+              <!-- Person 3 -->
+              <div class="person">
+                <div class="image-content">
+                  <img src="img/person3.jpg" alt="Quintin">
+                </div>
+                <div class="text-content">
+                  <h3>
+                    Quintín Moreno                  </h3>
+                  <h4>Productor Ejecutivo</h4>
+                  <p>
+                    Socio fundador de Finito Films, es un emprendedor con experiencia en distintos sectores. A lo largo de su trayectoria ha impulsado varias 
+                    empresas, siempre con un enfoque innovador y creativo. Desde hace años mantiene una estrecha relación con el cine, industria en la 
+                    que ha encontrado un espacio natural para combinar visión empresarial y pasión artística.                  
+                  </p>
+                </div>
+              </div>
+          
+              <!-- Person 4 -->
+              <div class="person">
+                <div class="image-content">
+                  <img src="img/person4.jpg" alt="Lucia">
+                </div>
+                <div class="text-content">
+                  <h3>
+                    Alejandra Rodríguez
+                    <a href="https://www.imdb.com/es/name/nm8141326/" target="_blank" rel="noopener noreferrer">
+                      <button class="imdb-button">IMDB</button>
+                    </a>
+                  </h3>
+                  <h4>Guionista</h4>
+                  <p>
+                    Guionista con amplia experiencia en cine y televisión, especializada en comedia y narrativas contemporáneas. Ha colaborado en películas como Matando Cabos 2: La Máscara del Máscara y Amigas, y en series como Control Z, Todo por Lucy y Un Buen Divorcio. Su versatilidad creativa también la ha llevado a explorar la actuación, la improvisación y la novela gráfica. Actualmente combina la escritura con proyectos de televisión y teatro, consolidándose como una voz innovadora en la comedia y la ficción audiovisual.                  </p>
+                </div>
+              </div>
+          
+            </div>
+          </section>
+  
+    
+
+    <section id="projects" class="project-section">
+        <h1>PROYECTOS</h1>
+        <div class="project-image-grow">
+          <img src="img/elhogar.jpg" alt="hogar">
+        </div>
+        <h2>El Hogar</h2>
+        <h3>POSTPRODUCCIÓN</h3>
+        <p>(Largometraje de ficción, en postproducción)
+            El Hogar es la ópera prima escrita y dirigida por Miguel García Moreno, y marca el inicio de Finito Films como casa productora comprometida con el cine autoral. El proyecto nació a partir de una inquietud profunda sobre la naturaleza de la familia, el aislamiento y la identidad, temas que se entrelazan en un thriller psicológico cargado de simbolismo y resonancia social.
+            Desde sus primeras etapas de desarrollo, El Hogar fue concebido con una visión clara y un equipo apasionado. Su guion fue trabajado con rigor y sensibilidad, lo que permitió que se consolidara como una propuesta sólida dentro del panorama del cine independiente. Tras un proceso de casting, planeación y rodaje que se llevó a cabo entre noviembre y diciembre de 2024, el proyecto se encuentra ahora en etapa de postproducción.
+            Actualmente, El Hogar busca financiamiento para concluir su proceso de postproducción y formar una estrategia internacional de lanzamiento, incluyendo una ruta de festivales y el acercamiento con agentes de ventas. Este largometraje representa no solo una historia intensa y humana, sino también el espíritu de Finito Films: producir cine con alma, calidad y proyección internacional.</p>
+    </section>
+
+    <section class="contact" id="contact">
+      <h1>ESCRÍBENOS</h1>
+    </section>
+    <section class="minimal-contact-section">
+      <div class="contact-row">
+        <div class="contact-box">
+          <div class="line"></div>
+          <p><strong>CONTACTO:</strong></p>
+          <p>TELÉFONO: +52 (55) 3040 8478</p>
+          <p>+52 (55) 6610 6137</p>
+        </div>
+        <div class="contact-box">
+          <div class="line"></div>
+          <!-- Empty column for spacing (optional) -->
+        </div>
+        <div class="contact-box">
+          <div class="line"></div>
+          <p><strong>EMAIL:</strong></p>
+          <p>FINITOFILMS@GMAIL.COM</p>
+        </div>
+      </div>
+    </section>
+        </div>
+</div>
+    </body>
+
+</html>
